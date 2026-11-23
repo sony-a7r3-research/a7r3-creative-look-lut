@@ -1,0 +1,34 @@
+# Python bytecode & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Strictly exclude proprietary binaries & personal camera media
+*.so
+*.elf
+*.ko
+*.o
+*.bin
+*.ARW
+*.arw
+*.MP4
+*.mp4
+*.JPG
+*.jpg
+*.wav
+*.WAV
+
+# OS metadata
+.DS_Store
