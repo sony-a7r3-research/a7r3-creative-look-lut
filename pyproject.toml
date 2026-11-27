@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [
-  { name = "kan-xx contributors" }
+  { name = "sony-a7r3-research contributors" }
 ]
 
 [tool.setuptools]
@@ -20,5 +20,5 @@ package-dir = { "" = "src" }
 where = ["src"]
 
 [project.urls]
-Homepage = "https://github.com/kan-xx/a7r3-creative-look-lut"
-Repository = "https://github.com/kan-xx/a7r3-creative-look-lut"
+Homepage = "https://github.com/sony-a7r3-research/a7r3-creative-look-lut"
+Repository = "https://github.com/sony-a7r3-research/a7r3-creative-look-lut"
